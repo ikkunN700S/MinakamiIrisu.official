@@ -311,8 +311,8 @@ img {
 }
 
 .movie {
-    width: 930px;
-    max-width: 90%;
+    aspect-ratio: 16 / 9;
+    max-width: 900px;
     background-color: #f8f8f8;
     padding: 50px 60px;
     margin-top: 55px;
@@ -339,7 +339,7 @@ img {
 .movie iframe {
     display: block;
     width: 100%;
-    height: 450px;
+    height: 100%;
     margin-top: 30px;
 }
 
