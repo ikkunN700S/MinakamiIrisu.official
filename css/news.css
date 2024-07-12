@@ -16,7 +16,6 @@
     font-family: 'Montserrat', sans-serif;
     font-size: 32px;
     font-weight: bold;
-    width: 1600px;
     margin-left: 15px;
     margin-right: 15px;
 }
@@ -38,7 +37,7 @@
     align-items: center;
 }
 .feature-text {
-    max-width: 500px;
+    max-width: 700px;
     margin-right: 40px;
 }
 
@@ -58,6 +57,12 @@
     text-align: center;
 }
 
+.feature-text h3 {
+    font-size: 14px;
+    line-height: 15px;
+    text-align: left;
+}
+
 .feature-text p {
     font-size: 15px;
     line-height: 28px;
@@ -75,6 +80,12 @@
     font-size: 15px;
     line-height: 28px;
     margin-top: 25px;
+}
+
+.feature-text a{
+    font-size: 15px;
+    line-height: 28px;
+    margin-top: 10px;
 }
 
 .movie {
