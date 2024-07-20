@@ -9,7 +9,7 @@ nav.floating {
 
 .title {
     height: 310px;
-    background-image: url(../images/index/bg_main_2.png);
+    background-image: url(../images/common/minakamiirisu_back.jpg);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
@@ -83,7 +83,7 @@ nav.floating {
     width: 36px;
     height: 3px;
     background-color: #06a7cf;
-    margin-top: 20px;
+    margin-top: 10px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -119,7 +119,7 @@ nav.floating {
     width: 200px;
     height: 3px;
     background-color: #06a7cf;
-    margin-top: 20px;
+    margin-top: 10px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -140,6 +140,46 @@ nav.floating {
     margin-top: auto;
     margin-left: auto;
     margin-right: auto;
+}
+
+.tweets {
+    aspect-ratio: 3 / 2;
+    max-width: 600px;
+    background-color: #c2ebf9;
+    border-radius: 20px;
+    padding: 50px 60px;
+    margin-top: 55px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tweets a {
+    width: 100%;
+}
+
+.tweets h2 {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tweets h2::after {
+    content: '';
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #1da1f2;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tweets p {
+    font-size: 15px;
+    line-height: 28px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
 .lead {
@@ -313,7 +353,8 @@ img {
 .movie {
     aspect-ratio: 16 / 9;
     max-width: 900px;
-    background-color: #f8f8f8;
+    background-color: #f3bfbf;
+    border-radius: 20px;
     padding: 50px 60px;
     margin-top: 55px;
     margin-left: auto;
@@ -331,7 +372,8 @@ img {
     display: block;
     width: 36px;
     height: 3px;
-    background-color: #000000;
+    background-color: #840808;
+    margin-top: 10px;
     margin-left: auto;
     margin-right: auto;
 }
