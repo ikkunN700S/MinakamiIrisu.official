@@ -32,12 +32,18 @@ nav.floating {
     margin-top: 15px;
 }
 
+.wrapper {
+    display: flex;
+    margin-left: 40px;
+    margin-right: 40px;
+    justify-content: space-between;
+}
+
 .feature {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 930px;
-    max-width: 90%;
+    max-width: 800px;
     margin-top: 75px;
     margin-left: auto;
     margin-right: auto;
@@ -48,8 +54,7 @@ nav.floating {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    width: 930px;
-    max-width: 90%;
+    max-width: 800px;
     margin-bottom: 75px;
     margin-left: auto;
     margin-right: auto;
@@ -58,7 +63,7 @@ nav.floating {
 
 .feature-text {
     max-width: 700px;
-    margin-right: 40px;
+    margin-right: 30px;
 }
 
 .reverse {
@@ -66,7 +71,7 @@ nav.floating {
 }
 
 .reverse .feature-text {
-    margin-left: 40px;
+    margin-left: 30px;
     margin-right: 0;
 }
 
@@ -98,8 +103,7 @@ nav.floating {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 930px;
-    max-width: 90%;
+    max-width: 800px;
     margin-top: 100px;
     margin-left: auto;
     margin-right: auto;
@@ -128,7 +132,7 @@ nav.floating {
     font-size: 20px;
     line-height: 28px;
     margin-top: 25px;
-    margin-left: auto;
+    margin-right: 30px;
 }
 
 .profile-text p::after{
@@ -144,17 +148,20 @@ nav.floating {
 
 .tweets {
     aspect-ratio: 3 / 2;
-    max-width: 600px;
+    max-width: 500px;
+    width: 100%;
     background-color: #c2ebf9;
     border-radius: 20px;
-    padding: 50px 60px;
+    padding: 20px 20px;
     margin-top: 55px;
     margin-left: auto;
     margin-right: auto;
+    text-align: center;
 }
 
 .tweets a {
     width: 100%;
+    height: 100%;
 }
 
 .tweets h2 {
@@ -179,6 +186,48 @@ nav.floating {
     line-height: 28px;
     margin-top: 20px;
     margin-bottom: 20px;
+    text-align: center;
+}
+
+.movie {
+    aspect-ratio: 16 / 9;
+    max-width: 900px;
+    background-color: #f3bfbf;
+    border-radius: 20px;
+    padding: 20px 20px;
+    margin-top: 55px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.movie h2 {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.movie h2::after {
+    content: '';
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #840808;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.movie iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin-top: 30px;
+}
+
+.movie p {
+    font-size: 15px;
+    line-height: 28px;
+    margin-top: 20px;
     text-align: center;
 }
 
@@ -305,6 +354,15 @@ img {
         padding-top: 50px;
     }
 
+    .wrapper {
+        display: block;
+    }
+
+    .tweets {
+        max-width: 500px;
+        width: 100%;
+    }
+
     .footer-logo {
         margin-top: 60px;
     }
@@ -348,48 +406,6 @@ img {
     font-size: 14px;
     font-weight: bold;
     margin-top: 90px;
-}
-
-.movie {
-    aspect-ratio: 16 / 9;
-    max-width: 900px;
-    background-color: #f3bfbf;
-    border-radius: 20px;
-    padding: 50px 60px;
-    margin-top: 55px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.movie h2 {
-    font-size: 22px;
-    font-weight: bold;
-    text-align: center;
-}
-
-.movie h2::after {
-    content: '';
-    display: block;
-    width: 36px;
-    height: 3px;
-    background-color: #840808;
-    margin-top: 10px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.movie iframe {
-    display: block;
-    width: 100%;
-    height: 100%;
-    margin-top: 30px;
-}
-
-.movie p {
-    font-size: 15px;
-    line-height: 28px;
-    margin-top: 20px;
-    text-align: center;
 }
 
 .footer {
