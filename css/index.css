@@ -223,6 +223,7 @@ nav.floating {
     width: 100%;
     height: 100%;
     margin-top: 30px;
+    border-radius: 20px;
 }
 
 .movie p {
