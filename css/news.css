@@ -78,6 +78,20 @@
     text-decoration: underline;
 }
 
+.additional {
+    background-color: #ffcfcf;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.additional p {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
 .movie {
     width: 930px;
     max-width: 90%;
