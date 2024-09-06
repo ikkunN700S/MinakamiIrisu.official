@@ -133,7 +133,6 @@ nav.floating {
 
 .feature-text {
     max-width: 700px;
-    margin-right: 30px;
 }
 
 .reverse {
@@ -141,8 +140,7 @@ nav.floating {
 }
 
 .reverse .feature-text {
-    margin-left: 30px;
-    margin-right: 0;
+    
 }
 
 .feature-text h2 {
