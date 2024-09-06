@@ -57,14 +57,49 @@ nav.floating {
 
 .information-text h2 {
     font-size: 25px;
-    text-shadow: 1px 1px 1px #c91a1a;
+    text-shadow: 1px 1px 1px #c7c7c7;
 }
 
 .information-text p {
     margin-top: 15px;
     font-size: 20px;
     text-decoration: underline;
-    text-shadow: 1px 1px 5px #00c6f3;
+    text-shadow: 1px 1px 5px #9fe2f1;
+}
+
+.pickup {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 500px;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: flex-start;
+    justify-content: center center;
+    border-radius: 50px;
+    background-color: #caffc5;
+}
+
+.pickupText {
+    max-width: 700px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.pickupText h2 {
+    font-size: 25px;
+    text-shadow: 1px 1px 1px #b7acff;
+}
+
+.pickupText p {
+    margin-top: 15px;
+    font-size: 20px;
+    text-decoration: underline;
+    text-shadow: 1px 1px 5px #e0ff89;
 }
 
 .wrapper {
