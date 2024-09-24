@@ -134,6 +134,24 @@
     text-align: center;
 }
 
+.feature-text button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 240px;
+    height: 32px;
+    padding: 8px 24px;
+    font-family: sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+    overflow-wrap: anywhere;
+    background-color: #4382ff;
+    border-radius: 16px; /* (buttonの高さ / 2) の値 */
+    margin-top: 5px;
+}
+
 .footer {
     margin-top: 100px;
 }
