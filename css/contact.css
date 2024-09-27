@@ -41,6 +41,34 @@
     margin-top: 25px;
 }
 
+.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 930px;
+    max-width: 90%;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+}
+
+.text h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 28px;
+    margin-top: 10px;
+}
+
+.text ul li {
+    list-style: circle;
+    margin-top: 10px;
+}
+
 .footer {
     margin-top: 100px;
 }
