@@ -46,6 +46,16 @@
     margin-bottom: 20px;
 }
 
+.feature-text h5 {
+    font-size: 20px;
+    font-weight: lighter;
+    line-height: 15px;
+    text-align: left;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
 .feature-text p {
     font-size: 15px;
     line-height: 28px;
@@ -70,6 +80,10 @@
     font-size: 20px;
     line-height: 35px;
     margin-top: 10px;
+}
+
+.feature-text img {
+    max-height: 500px;
 }
 
 .feature-text span {
