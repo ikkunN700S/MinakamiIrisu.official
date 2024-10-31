@@ -28,7 +28,10 @@
     margin-top: 30px;
     margin-left: auto;
     margin-right: auto;
+    margin-bottom: 30px;
     align-items: center;
+    background-color: #cfcff5;
+    border-radius: 30px;
 }
 
 .myMusic h1{
@@ -71,11 +74,14 @@
     justify-content: space-between;
     width: 930px;
     max-width: 90%;
-    margin-top: 40px;
+    margin-top: 30px;
     margin-left: auto;
     margin-right: auto;
     margin-bottom: 30px;
+    margin-bottom: 30px;
     align-items: center;
+    background-color: #fae0ca;
+    border-radius: 30px;
 }
 
 .myAlbum h1{
@@ -119,7 +125,7 @@
     justify-content: center;
     width: 100%;
     max-width: 240px;
-    height: 32px;
+    height: auto;
     padding: 8px 24px;
     font-family: sans-serif;
     font-size: 16px;
@@ -129,6 +135,9 @@
     background-color: #a5e7ff;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
     margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5px;
 }
 
 .myAlbum button {
@@ -137,7 +146,7 @@
     justify-content: center;
     width: 100%;
     max-width: 240px;
-    height: 32px;
+    height: auto;
     padding: 8px 24px;
     font-family: sans-serif;
     font-size: 16px;
@@ -147,6 +156,9 @@
     background-color: #a5e7ff;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
     margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5px;
 }
 
 .intro button {
@@ -155,7 +167,7 @@
     justify-content: center;
     width: 100%;
     max-width: 240px;
-    height: 32px;
+    height: auto;
     padding: 8px 24px;
     font-family: sans-serif;
     font-size: 16px;
@@ -165,6 +177,9 @@
     background-color: #4382ff;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
     margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5px;
 }
 
 .existMusic{
@@ -203,8 +218,7 @@
     align-items: center;
     justify-content: center;
     width: 100%;
-    max-width: 240px;
-    height: 32px;
+    height: auto;
     padding: 8px 24px;
     font-family: sans-serif;
     font-size: 16px;
@@ -213,5 +227,6 @@
     overflow-wrap: anywhere;
     background-color: #051432;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
-    margin-top: 20px;
+    margin-top: 10px;
+    margin-bottom: 5px;
 }
