@@ -16,7 +16,6 @@ nav.floating {
     height: 30px;
     background: radial-gradient(circle, rgb(0, 204, 255) 0%, rgba(30, 210, 255, 0) 70%);
     border-radius: 50%;
-    mix-blend-mode: screen;
     transform: translate(0,0);
     transition: transform 0.1s;
     transition-timing-function: ease-out;
