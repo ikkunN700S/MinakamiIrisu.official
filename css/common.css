@@ -107,6 +107,10 @@ img {
 }
 
 @media (max-width: 800px){
+    #stalker{
+        display: none;
+    }
+    
     .site-menu ul {
         display: block;
         text-align: center;
@@ -121,7 +125,7 @@ img {
         top: 0;
         left: 0;
         right: 0;
-        background-color: #ffffff;
+        background-color: #007b8e;
         height: 50px;
         z-index: 10;
         box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
@@ -143,8 +147,8 @@ img {
         top: 100%;
         left: 0;
         right: 0;
-        color: #ffffff;
-        background-color: #736e62;
+        color: #e4e4e4;
+        background-color: #442a50;
         padding-top: 30px;
         padding-bottom: 50px;
         display: none;
@@ -182,7 +186,7 @@ img {
 }
 
 .footer {
-    color: #ffffff;
+    color: #e4e4e4;
     background-color: #24211b;
     padding-top: 30px;
     padding-bottom: 15px;
