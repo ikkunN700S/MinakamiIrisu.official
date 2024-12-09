@@ -114,6 +114,10 @@
     font-weight: bold;
 }
 
+.links{
+    text-decoration: underline;
+}
+
 .movie {
     aspect-ratio: 16 / 9;
     max-width: 900px;
