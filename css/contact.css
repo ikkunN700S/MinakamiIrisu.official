@@ -41,6 +41,10 @@
     margin-top: 25px;
 }
 
+.links{
+    text-decoration: underline;
+}
+
 .text {
     display: flex;
     flex-direction: column;

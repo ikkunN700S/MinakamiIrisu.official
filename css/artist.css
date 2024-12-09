@@ -30,7 +30,8 @@
     margin-right: auto;
     margin-bottom: 30px;
     align-items: center;
-    background-color: #cfcff5;
+    color: #e4e4e4;
+    background-color: #5d5d71;
     border-radius: 30px;
 }
 
@@ -80,7 +81,8 @@
     margin-bottom: 30px;
     margin-bottom: 30px;
     align-items: center;
-    background-color: #fae0ca;
+    color: #e4e4e4;
+    background-color: #8d7c6d;
     border-radius: 30px;
 }
 
@@ -129,10 +131,10 @@
     padding: 8px 24px;
     font-family: sans-serif;
     font-size: 16px;
-    color: #000000;
+    color: #e4e4e4;
     text-align: center;
     overflow-wrap: anywhere;
-    background-color: #a5e7ff;
+    background-color: #1f5569;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
     margin-top: 5px;
     margin-left: auto;
@@ -150,10 +152,10 @@
     padding: 8px 24px;
     font-family: sans-serif;
     font-size: 16px;
-    color: #000000;
+    color: #e4e4e4;
     text-align: center;
     overflow-wrap: anywhere;
-    background-color: #a5e7ff;
+    background-color: #1f5569;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
     margin-top: 5px;
     margin-left: auto;
@@ -226,7 +228,7 @@
     color: #ffffff;
     text-align: center;
     overflow-wrap: anywhere;
-    background-color: #051432;
+    background-color: #005f96;
     border-radius: 16px; /* (buttonの高さ / 2) の値 */
     margin-top: 10px;
     margin-left: auto;
