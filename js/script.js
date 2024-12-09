@@ -19,13 +19,3 @@ window.addEventListener('load', function () {
             );
         });
     });
-
-const stalker = document.createElement('div');
-stalker.id = 'stalker';
-document.body.appendChild(stalker);
-
-const stalker = document.getElementById('stalker');
-
-document.addEventListener('mousemove', function (e){
-    stalker.style.transform = 'translate(' + e.clientX + 'px, ' + e.clientY + 'px)';
-});

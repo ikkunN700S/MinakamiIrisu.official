@@ -12,10 +12,11 @@ nav.floating {
     position: fixed;
     top: -8px;
     left: -8px;
-    width: 16px;
-    height: 16px;
-    background: rgba(0,0,0,0.5);
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle, rgb(0, 204, 255) 0%, rgba(30, 210, 255, 0) 70%);
     border-radius: 50%;
+    mix-blend-mode: screen;
     transform: translate(0,0);
     transition: transform 0.1s;
     transition-timing-function: ease-out;
