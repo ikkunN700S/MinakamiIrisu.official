@@ -118,6 +118,10 @@
     text-decoration: underline;
 }
 
+.lists{
+    list-style: decimal;
+}
+
 .movie {
     aspect-ratio: 16 / 9;
     max-width: 900px;

@@ -67,3 +67,7 @@
 .shohyo p {
     font-size: 12px;
 }
+
+.lists{
+    list-style: decimal;
+}
