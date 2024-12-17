@@ -101,7 +101,7 @@
 }
 
 .additional {
-    background-color: #ffcfcf;
+    background-color: #a02e2e;
     border-radius: 30px;
     text-align: center;
 }
@@ -125,7 +125,7 @@
 .movie {
     aspect-ratio: 16 / 9;
     max-width: 900px;
-    background-color: #a6adff;
+    background-color: #54577a;
     border-radius: 20px;
     padding: 20px 20px;
     margin-top: 55px;
