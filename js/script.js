@@ -19,3 +19,34 @@ window.addEventListener('load', function () {
             );
         });
     });
+
+    $(function(){
+        var flg = null;
+        var check_access = function () {
+          // ★sessionStorageの値を判定
+            if (sessionStorage.getItem('access_flg')) {
+            // 2回目以降
+            flg = 1;
+            } else {
+            // 1回目
+            sessionStorage.setItem('access_flg', true);
+            flg = 0
+            }
+            return flg;
+        }
+
+        var $i = check_access();
+        if($i == 0){
+          // 1回目アクセスの処理
+            $(window).on('load', function () {
+                $('.loader').fadeIn(800, function(){
+                    setTimeout(function () {
+                        $('.loader').fadeOut(800);
+                        }, 1500)
+                    });
+                });
+        }else{
+          // 2回目アクセスの処理
+        }
+    })
+
