@@ -13,14 +13,13 @@ nav.floating {
     height: 100vh;
     background-color: #000000;
     z-index: 555;
-    top: 0;
     left: 0;
+    top: 0;
     display: flex;
     justify-content: center;
     align-items: center;
     display: none;
 }
-
 
 #stalker {
     pointer-events: none;
@@ -409,6 +408,10 @@ img {
 @media (max-width: 800px){
     #stalker{
         display: none;
+    }
+
+    .loader img{
+        margin-top: 33vh;
     }
 
     .site-menu ul {
