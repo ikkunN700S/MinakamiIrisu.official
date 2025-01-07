@@ -55,7 +55,10 @@
     margin-top: 20px;
     margin-bottom: 20px;
     margin-left: 20px;
-    text-decoration: underline;
+}
+
+.aboutMusic ul li h2{
+    font-size: 20px;
 }
 
 .aboutMusic span {
