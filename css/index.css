@@ -110,7 +110,7 @@ nav.floating {
     justify-content: center center;
     border-radius: 50px;
     color: #000000;
-    background-color: #83a67f;
+    background-color: #b9ca7f;
 }
 
 .pickupText {
@@ -124,14 +124,14 @@ nav.floating {
 
 .pickupText h2 {
     font-size: 25px;
-    text-shadow: 1px 1px 1px #b7acff;
+    text-shadow: 2px 1px 3px #76cfff;
 }
 
 .pickupText p {
     margin-top: 15px;
     font-size: 20px;
     text-decoration: underline;
-    text-shadow: 1px 1px 5px #e0ff89;
+    text-shadow: 1px 1px 5px #ffb96e;
 }
 
 .wrapper {
