@@ -508,15 +508,15 @@ img {
 }
 
 .footer-logo {
-    display: block;
+    display: flex;
     width: 10px;
-    margin-top: 90px;
 }
+
 
 .copyright {
     font-size: 14px;
     font-weight: bold;
-    margin-top: 90px;
+    margin-top: 10px;
 }
 
 .footer {
