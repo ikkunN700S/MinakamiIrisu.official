@@ -52,9 +52,9 @@
 
 .aboutMusic ul li {
     font-size: 18px;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     margin-left: 20px;
+    line-height: 25px;
 }
 
 .aboutMusic ul li h2{

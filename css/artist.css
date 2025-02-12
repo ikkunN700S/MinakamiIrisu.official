@@ -119,6 +119,7 @@
 .myAlbum a{
     font-size: 20px;
     margin-bottom: 10px;
+    text-decoration: underline;
 }
 
 .myMusic button {
