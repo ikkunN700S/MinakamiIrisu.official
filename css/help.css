@@ -50,6 +50,10 @@
     line-height: 20px;
 }
 
+.aboutMusic a {
+    text-decoration: underline;
+}
+
 .aboutMusic ul li {
     font-size: 18px;
     margin-bottom: 10px;
