@@ -61,6 +61,26 @@ nav.floating {
     margin-top: 15px;
 }
 
+.title button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 300px;
+    height: 60px;
+    padding: 8px 24px;
+    font-family: sans-serif;
+    font-size: 30px;
+    color: #ffffff;
+    text-align: center;
+    overflow-wrap: anywhere;
+    background-color: #00a6ff;
+    border-radius: 20px; /* (buttonの高さ / 2) の値 */
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .information {
     display: flex;
     flex-direction: column;
