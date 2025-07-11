@@ -1,5 +1,230 @@
 @charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
 
+*,
+::before,
+::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #f5f5f5;
+    background-color: #0d1117;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+a:hover {
+    color: #00bcd4;
+    text-decoration: underline;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ヘッダー */
+.header {
+    background-color: #0d1117;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    max-width: 1200px;
+    height: 80px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    width: 70px;
+}
+
+.toggle-menu-button {
+    display: none;
+}
+
+.site-menu ul {
+    display: flex;
+    gap: 24px;
+}
+
+.site-menu li a {
+    font-weight: 500;
+    padding: 8px 12px;
+    transition: background 0.2s ease;
+}
+.site-menu li a:hover {
+    background-color: #1a1a2a;
+    border-radius: 8px;
+}
+
+/* タイトル */
+.title {
+    height: 380px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+                url(../images/common/minakamiirisu_newlogo_header.png) center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.title h1 {
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.title p {
+    font-size: 22px;
+    margin-top: 10px;
+    opacity: 0.85;
+}
+
+.title button {
+    margin-top: 30px;
+    padding: 16px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(135deg, #00bcd4, #0097a7);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+}
+.title button:hover {
+    background: linear-gradient(135deg, #26c6da, #00acc1);
+    transform: scale(1.05);
+}
+
+/* セクション共通 */
+.information, .pickup, .feature, .profile, .movie {
+    background-color: #1a1a28;
+    border-radius: 16px;
+    padding: 30px 24px;
+    margin: 40px auto;
+    max-width: 800px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* 情報セクション */
+.information-text h2,
+.pickupText h2,
+.feature-text h2,
+.profile-text h2,
+.movie h2 {
+    font-size: 24px;
+    color: #00bcd4;
+    margin-bottom: 16px;
+    text-align: center;
+    position: relative;
+}
+.information-text h2::after,
+.pickupText h2::after,
+.feature-text h2::after,
+.profile-text h2::after,
+.movie h2::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 3px;
+    background: #00bcd4;
+    margin: 10px auto 0;
+}
+
+.information-text p,
+.pickupText p,
+.feature-text p,
+.profile-text p,
+.movie p {
+    font-size: 17px;
+    margin-top: 16px;
+    text-align: center;
+}
+
+/* リストリンク */
+.pickupText ul,
+.information-text ul {
+    padding-top: 10px;
+}
+.pickupText li,
+.information-text li {
+    margin: 10px 0;
+}
+
+.feature-text, .profile-text {
+    text-align: center;
+}
+
+.profile-text p::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background-color: #00bcd4;
+    margin-top: 10px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.movie iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-top: 24px;
+    border-radius: 12px;
+    border: none;
+}
+
+/* フッター */
+.footer {
+    color: #bbb;
+    background-color: #101010;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 100px;
+}
+.footer .site-menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.footer-logo img {
+    width: 100px;
+    margin-bottom: 16px;
+}
+.copyright {
+    font-size: 14px;
+}
+
+#site-version {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 4px;
+}
+
+/* カーソル */
 #stalker {
     pointer-events: none;
     position: fixed;
@@ -7,201 +232,56 @@
     left: -8px;
     width: 30px;
     height: 30px;
-    background: radial-gradient(circle, rgb(0, 204, 255) 0%, rgba(30, 210, 255, 0) 70%);
+    background: radial-gradient(circle, rgba(0, 204, 255, 0.4), transparent 70%);
     border-radius: 50%;
     transform: translate(0,0);
-    transition: transform 0.1s;
-    transition-timing-function: ease-out;
+    transition: transform 0.1s ease-out;
     z-index: 999;
 }
 
-.title {
-    height: 310px;
-    background-image: url(../images/common/minakamiirisu_back.jpg);
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: #ffffff;
-    text-shadow: 1px 1px 10px #4b2c14;
-}
-
-.title h1 {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 32px;
-    font-weight: bold;
-}
-
-.title p {
-    font-size: 14px;
-    margin-top: 15px;
-}
-
-*,
-::before,
-::after{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
-
-ul, ol{
-    list-style: none;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-body {
-    font-family: sans-serif;
-    font-size: 16pt;
-    color: #e4e4e4;
-    line-height: 1;
-    background-color: #001a2d;
-}
-
-img {
-    max-width: 100%;
-}
-
-.header-inner {
-    max-width: 1200px;
-    height: 110px;
-    margin-left: auto;
-    margin-right: auto;
-    padding-left: 40px;
-    padding-right: 40px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.toggle-menu-button {
-    display: none;
-}
-
-.header-logo {
-    display: block;
-    width: 100px;
-}
-
-.site-menu ul {
-    display: flex;
-}
-
-.site-menu ul li {
-    margin-left: 20px;
-    margin-right: 20px;
-}
-
-.site-menu ul li a {
-    font-family: "Noto Serif JP", serif;
-    font-optical-sizing: auto;
-    font-weight: 200;
-    font-style: normal;
-}
-
-@media (max-width: 800px){
-    #stalker{
-        display: none;
-    }
-    
-    .site-menu ul {
-        display: block;
-        text-align: center;
-    }
-
-    .site-menu li {
-        margin-top: 20px;
-    }
-
-    .header {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        background-color: #001a2d;
-        height: 50px;
-        z-index: 10;
-        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
-    }
-
+/* レスポンシブ対応 */
+@media (max-width: 800px) {
     .header-inner {
-        padding-left: 20px;
-        padding-right: 20px;
-        height: 100%;
-        position: relative;
+        height: 60px;
     }
 
     .header-logo {
-        width: 50px;
+        width: 60px;
+    }
+
+    .toggle-menu-button {
+        display: block;
+        width: 36px;
+        height: 36px;
+        background: url(../images/common/icon-menu.png) center/contain no-repeat;
+        background-color: transparent;
+        border: none;
     }
 
     .header-site-menu {
+        display: none;
         position: absolute;
         top: 100%;
         left: 0;
         right: 0;
-        color: #e4e4e4;
-        background-color: #442a50;
-        padding-top: 30px;
-        padding-bottom: 50px;
-        display: none;
+        background: #222;
+        padding: 20px 0;
     }
 
     .header-site-menu.is-show {
         display: block;
     }
 
+    .site-menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site-menu li {
+        margin: 10px 0;
+    }
+
     .main {
-        padding-top: 50px;
+        padding-top: 60px;
     }
-
-    .footer-logo {
-        margin-top: 60px;
-    }
-
-    .copyright {
-        margin-top: 50px;
-    }
-
-    .toggle-menu-button {
-        display: block;
-        width: 44px;
-        height: 34px;
-        background-image: url(../images/common/icon-menu.png);
-        background-size: 50%;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-color: transparent;
-        border: none;
-        border-radius: 0;
-        outline: none;
-    }
-}
-
-.footer {
-    color: #e4e4e4;
-    background-color: #24211b;
-    padding-top: 30px;
-    padding-bottom: 15px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.footer-logo {
-    display: block;
-    width: 10px;
-}
-
-.copyright {
-    font-size: 14px;
-    font-weight: bold;
-    margin-top: 10px;
 }
